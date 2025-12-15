@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Neural Report</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="center">
+    <div class="core">
+      <h1>NEURAL REPORT</h1>
+      <p id="summary"></p>
+      <p id="efficiency"></p>
+
+      <button onclick="location.href='index.html'">Recalibrate</button>
+    </div>
+
+    <script>
+      const r = JSON.parse(localStorage.getItem("neuralResult"));
+
+      summary.innerText = `Accuracy: ${r.correct}/${r.total}`;
+
+      efficiency.innerText = `Neural Efficiency: ${r.efficiency}%`;
+    </script>
+  </body>
+</html>

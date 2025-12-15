@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Neural Assessment</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="center">
+    <div class="core">
+      <h1>NEURAL ASSESSMENT INTERFACE</h1>
+      <p class="muted">Cognitive synchronization required</p>
+
+      <input id="name" placeholder="Subject ID" />
+      <p id="err" class="err hidden">Neural ID missing</p>
+
+      <button onclick="init()">Synchronize</button>
+    </div>
+
+    <script>
+      function init() {
+        const input = document.getElementById("name");
+        const err = document.getElementById("err");
+
+        if (!input.value || !input.value.trim()) {
+          err.classList.remove("hidden");
+          return;
+        }
+
+        localStorage.setItem("subject", input.value.trim());
+        location.href = "exam.html";
+      }
+    </script>
+  </body>
+</html>

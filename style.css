@@ -1,0 +1,88 @@
+body {
+  background: radial-gradient(circle at center, #101820, #000);
+  font-family: system-ui, monospace;
+  color: #c7f9ff;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.core,
+.brain {
+  background: rgba(20, 30, 40, 0.85);
+  border-radius: 18px;
+  padding: 35px;
+  width: 420px;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.15);
+}
+
+.brain {
+  width: 600px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.signal {
+  height: 6px;
+  background: linear-gradient(90deg, #5ef, #0ff);
+  width: 0%;
+  margin-bottom: 20px;
+}
+
+.choice {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.choice:hover {
+  background: rgba(0, 255, 255, 0.15);
+  transform: translateX(6px);
+}
+
+input,
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: #0ff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.muted {
+  opacity: 0.6;
+}
+
+.warn {
+  color: #ff6b6b;
+  margin-top: 10px;
+}
+
+.err {
+  color: #ff6b6b;
+}
+
+.hidden {
+  display: none;
+}
+.loading {
+  animation: pulse 1.5s infinite;
+}
